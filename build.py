@@ -10,7 +10,7 @@ import tempfile
 import zipfile
 
 ROOT = Path(__file__).resolve().parent
-NAME = "monocreate-aeronautica-villager-safety-0.1.0"
+NAME = "monocreate-aeronautica-villager-safety-0.1.1"
 MAIN = "src/main/java/local/monocreate/villagersafety/VillagerSafety.java"
 RESOURCE = "src/main/resources/META-INF/neoforge.mods.toml"
 DOUBLE_NAMES = [

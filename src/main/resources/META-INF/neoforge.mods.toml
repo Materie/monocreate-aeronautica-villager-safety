@@ -3,13 +3,13 @@ loaderVersion="[4,)"
 license="MIT"
 [[mods]]
 modId="monocreate_villager_safety"
-version="0.1.0"
+version="0.1.1"
 displayName="MonoCreate Aeronautica Villager Safety"
 description='''Villagers ignore damage without a living non-spectator player within 128 blocks in the same dimension.'''
 [[dependencies.monocreate_villager_safety]]
 modId="neoforge"
 type="required"
-versionRange="[21.1.265]"
+versionRange="[21.1.265,21.1.266]"
 ordering="NONE"
 side="SERVER"
 [[dependencies.monocreate_villager_safety]]

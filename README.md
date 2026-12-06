@@ -46,9 +46,20 @@ blindness/poison/air loss are not removed. No live deployment or publication app
 
 ## Canonical packaging
 
-Build outputs `monocreate-aeronautica-villager-safety-0.1.0.jar` and `monocreate-aeronautica-villager-safety-0.1.0-source.zip`.
+Build outputs `monocreate-aeronautica-villager-safety-0.1.1.jar` and `monocreate-aeronautica-villager-safety-0.1.1-source.zip`.
 The canonical name changes display/packaging only, not mod IDs, Java packages,
 Mixin identifiers, dependencies or gameplay. Retain the matching source,
 LICENSE and provenance. This rebuilt candidate is not the exact earlier
 runtime-tested artifact. Combined-pack acceptance and publication approval
 remain separate. No download or live migration is performed by this build.
+
+
+## Loader declaration repair — 0.1.1
+
+Original Materie/AI-assisted metadata/documentation change, 2026-12-06, scoped MIT.
+NeoForge requirement is now `[21.1.265,21.1.266]`, not an unbounded future-version claim.
+Gameplay Java and functional resources are unchanged. The build remains pinned to
+the retained NeoForge 265 compile inputs; broader declaration is NOT runtime proof.
+Keep existing licenses/notices and distribute this exact matching preferred source.
+Outputs: `monocreate-aeronautica-villager-safety-0.1.1.jar` and `monocreate-aeronautica-villager-safety-0.1.1-source.zip`.
+Actual full-pack 266 startup/gameplay acceptance is still pending.

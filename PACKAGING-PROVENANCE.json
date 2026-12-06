@@ -1,0 +1,21 @@
+{
+  "authorship": "Original local Materie code/text with AI assistance",
+  "canonical_stem": "monocreate-aeronautica-villager-safety-0.1.0",
+  "canonical_title": "MonoCreate Aeronautica Villager Safety",
+  "date": "2026-11-30",
+  "installed": false,
+  "license": "Existing component LICENSE (MIT); no upstream bodies added",
+  "parent_archives": {
+    "monocreate-villager-safety-0.1.0-source.zip": "a9a4d982bb1f7fbbcac0b98c3d25a2d47f27d2b63fc5f8c117e778aafe171dee",
+    "monocreate-villager-safety-0.1.0.jar": "3aa1aab355316b27d5c9af3c882c36ab77571fddf381b612ad40afe66636263d"
+  },
+  "preserved": [
+    "production Java and test source bytes",
+    "internal IDs/namespaces",
+    "dependency hashes",
+    "mechanics",
+    "existing notices/provenance"
+  ],
+  "published": false,
+  "runtime_acceptance": "NOT TESTED ON THESE BYTES"
+}
